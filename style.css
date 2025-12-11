@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: left;
+    margin: 20px;
+}
+
+#ovladani {
+    margin-bottom: 20px;
+}
+
+#vystup {
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    font-size: 16px;
+}
+
+button {
+    padding: 5px 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.result {
+    margin-top: 20px;
+}
+
+.month {
+    margin-bottom: 10px;
+}
